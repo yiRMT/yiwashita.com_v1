@@ -1,12 +1,6 @@
 # yiwashita.com
 
-This is Yuichiro Iwashita's portfolio and blog made with [Next.js](https://nextjs.org/).
-
-This project is hosted on [Vercel](https://vercel.com/), which is a web app hosting service for Next.js projects.
-
-The original link to this website is https://yiwashita.com.
-The aliases are the following: https://www.yiwashita.com, https://yirmt.vercel.app, and https://yirmt.github.io.
-You can check redirect settings for https://yirmt.github.io in [this repo](https://github.com/yiRMT/yiRMT.github.io).
+> **Archived.** This is the previous version of https://yiwashita.com, made with [Next.js](https://nextjs.org/) and hosted on [Vercel](https://vercel.com/). The site was rebuilt with [Hugo](https://gohugo.io/) in December 2026, and this repository is no longer maintained.
 
 ## Getting started
 
@@ -15,4 +9,4 @@ You can check redirect settings for https://yirmt.github.io in [this repo](https
 
 ## License
 
-This project is under MIT license except for blog posts located in `./contents` and images located in `./public`.
+The source code is under the MIT License. The content in `./contents` and `./public` is **not**: all rights reserved. See [LICENSE](LICENSE).

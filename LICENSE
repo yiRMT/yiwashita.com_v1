@@ -1,3 +1,21 @@
+This repository contains material under different terms.
+
+1. Content: all rights reserved
+===============================
+
+Copyright (c) Yuichiro Iwashita. All rights reserved.
+
+This applies to the text, images and documents of the website, that is,
+everything in contents/ and public/.
+
+They may not be copied, modified or redistributed without prior written
+permission, except as permitted by law (for example, quotation). Code snippets
+shown in blog posts are available under the MIT License below. Third-party
+logos, trademarks and screenshots belong to their respective owners.
+
+2. Everything else (source code): MIT License
+=============================================
+
 Copyright 2024 Yuichiro Iwashita
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
